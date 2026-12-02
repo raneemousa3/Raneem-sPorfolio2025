@@ -36,6 +36,14 @@ const Projects = () => {
       link: 'https://github.com/sibai-autonomous-vehicle-team/carla-dreamer-sim'
     },
     {
+      id: 12,
+      title: 'AI Assistant for Educators | Digital Intelligence 2 Accelerator',
+      description: 'As an ML Developer Intern, I contributed to an AI assistant that helps educators find information in curriculum materials using retrieval-augmented generation (RAG). My work included backend development, migrating data from SAS to PostgreSQL, and implementing access controls for different users.',
+      image: '/images/di2-educator-assistant.png',
+      tags: ['RAG', 'PostgreSQL', 'AWS', 'Backend Development', 'Access Control'],
+      link: null
+    },
+    {
       id: 10,
       title: 'StillHere — Disaster Recovery Companion',
       description: 'Built with a teammate during a hackathon, StillHere is an early disaster-recovery prototype for organizing household needs and next steps. The Python and SQLite case service provides authenticated sessions, typed disaster intake, auditable updates, and an HTTP API; the browser demo uses a mock service and synthetic data for transparent 14-day financial scenarios. The project includes dependency graph planning with the Strands Agents SDK and Amazon Bedrock, with application hosting on Akamai Cloud.',
@@ -137,15 +145,20 @@ const Projects = () => {
                   className={styles.projectImage}
                   unoptimized
                 />
-                <div className={styles.projectOverlay}>
-                  <a href={project.link} className={styles.projectLink}>
-                    View Project
-                  </a>
-                </div>
+                {project.link && (
+                  <div className={styles.projectOverlay}>
+                    <a href={project.link} className={styles.projectLink}>
+                      View Project
+                    </a>
+                  </div>
+                )}
               </div>
               <div className={styles.projectContent}>
                 <h3 className={styles.projectTitle}>{project.title}</h3>
                 <p className={styles.projectDescription}>{project.description}</p>
+                {!project.link && (
+                  <p className={styles.privateRepository}>Private repository</p>
+                )}
                 <div className={styles.projectTags}>
                   {project.tags.map((tag, index) => (
                     <span key={index} className={styles.projectTag}>

@@ -104,6 +104,12 @@
   object-position: center 55%;
 }
 
+/* Frame the educator assistant branding within the project thumbnail. */
+.projectImage[alt="AI Assistant for Educators | Digital Intelligence 2 Accelerator"] {
+  object-fit: cover;
+  object-position: center 28%;
+}
+
 /* Specific style for Route N Roam image */
 .projectImage[alt="Route N Roam"] {
   object-fit: cover;
@@ -211,6 +217,13 @@
   line-height: 1.6;
   margin-bottom: var(--spacing-sm);
   flex-grow: 1;
+}
+
+.privateRepository {
+  font-family: var(--font-helvetica);
+  font-size: 0.8rem;
+  color: var(--color-dark-gray);
+  margin-bottom: var(--spacing-sm);
 }
 
 .projectTags {
