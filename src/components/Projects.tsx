@@ -106,22 +106,6 @@ const Projects = () => {
       tags: ['C++17', 'OOP', 'Linked List', 'Inheritance', 'Polymorphism'],
       link: 'https://github.com/raneemousa3/Online-Dresses-shop-Shopping-Cart-and-Wishlist'
     },
-    {
-      id: 8,
-      title: 'Spotify Top Songs Analysis',
-      description: 'A Streamlit-powered web app that taps into the Spotify API (via Spotipy) to pull in your most-played tracks and surface their audio features—danceability, energy, valence, and more—through interactive charts. Analyze your listening habits at a glance and get AI-driven song and artist recommendations tailored to your personal taste.',
-      image: '/images/SpotifyPersonalRec.png',
-      tags: ['Python', 'Spotipy', 'Streamlit', 'Pandas', 'API Integration'],
-      link: 'https://github.com/raneemousa3/spotify-top-songs-analysis'
-    },
-    {
-      id: 9,
-      title: 'NdLinear vs nn.Linear Performance Comparison',
-      description: 'Implemented a "NdLinear" layer to preserve multi-D input structure (text & video) and compared it with a conventional flatten+`nn.Linear` on AG News (text) and UCF-101 (video). Across both tasks—even when integrated with a frozen ResNet-18 backbone—NdLinear achieved lower validation loss and higher accuracy without adding parameters or slowing down training.',
-      image: '/images/graphND.jpeg',
-      tags: ['PyTorch',  'NDLinear', 'NLP', 'Computer Vision', 'Resnet18'],
-      link: 'https://github.com/raneemousa3/ndlinear-vs-nnlinear'
-    },
     
     
 
@@ -136,7 +120,7 @@ const Projects = () => {
       id="projects"
     >
       <div className={styles.container}>
-        <h2 className={styles.sectionTitle}>Projects</h2>
+        <h2 className={styles.sectionTitle}>Selected Projects</h2>
         <p className={styles.sectionDescription}>
           A collection of my recent work in AI, software development, and engineering.
         </p>
