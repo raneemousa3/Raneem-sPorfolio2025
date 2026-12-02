@@ -107,7 +107,7 @@
 /* Frame the educator assistant branding within the project thumbnail. */
 .projectImage[alt="AI Assistant for Educators | Digital Intelligence 2 Accelerator"] {
   object-fit: cover;
-  object-position: center 28%;
+  object-position: center 20%;
 }
 
 /* Specific style for Route N Roam image */
