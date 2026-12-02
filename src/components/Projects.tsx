@@ -28,6 +28,14 @@ const Projects = () => {
 
   const projects = [
     {
+      id: 11,
+      title: 'Safe RL for Autonomous Driving',
+      description: 'Working with Dr. Hussein Sibai’s team at WashU, I develop and evaluate camera-based car-following controllers in CARLA. The project combines CNN distance estimation and PID control with reinforcement learning, including Soft Actor-Critic (SAC) and Hamilton-Jacobi reachability-based safety value learning. I compare generalist controllers with specialists trained for different weather and lighting conditions, using context-based selection and conformal prediction to study uncertainty in their safety estimates. Experiments across nine weather and time-of-day combinations track collisions, following-distance error, task completion, and braking interventions.',
+      image: '/images/carla-safe-rl.png',
+      tags: ['Python', 'PyTorch', 'CARLA', 'Computer Vision', 'Reinforcement Learning', 'SAC', 'Hamilton-Jacobi Reachability', 'Conformal Prediction'],
+      link: 'https://github.com/sibai-autonomous-vehicle-team/carla-dreamer-sim'
+    },
+    {
       id: 10,
       title: 'StillHere — Disaster Recovery Companion',
       description: 'Built with a teammate during a hackathon, StillHere is an early disaster-recovery prototype for organizing household needs and next steps. The Python and SQLite case service provides authenticated sessions, typed disaster intake, auditable updates, and an HTTP API; the browser demo uses a mock service and synthetic data for transparent 14-day financial scenarios. The project includes dependency graph planning with the Strands Agents SDK and Amazon Bedrock, with application hosting on Akamai Cloud.',

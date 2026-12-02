@@ -98,6 +98,12 @@
   background-color: var(--color-light-gray);
 }
 
+/* Keep the lead vehicle visible when cropping the CARLA cover. */
+.projectImage[alt="Safe RL for Autonomous Driving"] {
+  object-fit: cover;
+  object-position: center 55%;
+}
+
 /* Specific style for Route N Roam image */
 .projectImage[alt="Route N Roam"] {
   object-fit: cover;
