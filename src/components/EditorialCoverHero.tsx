@@ -65,7 +65,7 @@ const EditorialCoverHero = ({
           <div className={styles.topRight}></div>
           <div className={styles.midLeft}>AI Enthusiast</div>
           <div className={styles.bottomRight}>
-          <p>I’m pursuing a B.S. in Computer Engineering and an M.S. in AI Engineering concurrently at Washington University in St. Louis, building on my mathematics degree from Simmons University.</p>
+          <p>Hello! I’m Raneem. I’m pursuing a B.S. in Computer Engineering and an M.S. in AI Engineering concurrently at Washington University in St. Louis, building on my mathematics degree from Simmons University.</p>
           <p>My research focuses on safe reinforcement learning for autonomous systems, including how to select controllers as operating conditions change. I also lead sensor integration for WashU Robotics’ autonomous submarine, working on sensor software, simulation, and the transition to real hardware.</p>
           <p>Outside of engineering, I enjoy playing the piano.</p>
           </div>
