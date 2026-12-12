@@ -65,10 +65,9 @@ const EditorialCoverHero = ({
           <div className={styles.topRight}></div>
           <div className={styles.midLeft}>AI Enthusiast</div>
           <div className={styles.bottomRight}>
-          <p>Hey! I’m Raneem, a senior at Washington University in St. Louis pursuing a bachelor’s in Computer Engineering and a master’s in AI Engineering. I also hold a degree in mathematics.</p>
-          <p>I build AI tools at WashU’s DI2 Accelerator and lead sensor integration for our robotics team’s autonomous submarine.</p>
-          <p>I’m especially interested in safe autonomous systems, embodied AI, and building machines that work reliably in the real world. I also co-founded Yoink!, a campus rental marketplace, and explore the intersection of computer vision and fashion through Fitted, my virtual fitting room project.</p>
-          <p>Always happy to exchange ideas, talk through a problem, or build something together.</p>
+          <p>I’m pursuing a B.S. in Computer Engineering and an M.S. in AI Engineering concurrently at Washington University in St. Louis, building on my mathematics degree from Simmons University.</p>
+          <p>My research focuses on safe reinforcement learning for autonomous systems, including how to select controllers as operating conditions change. I also lead sensor integration for WashU Robotics’ autonomous submarine, working on sensor software, simulation, and the transition to real hardware.</p>
+          <p>Outside of engineering, I enjoy playing the piano.</p>
           </div>
         </div>
         
